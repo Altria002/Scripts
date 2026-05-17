@@ -1,0 +1,5 @@
+pycryptodome
+asyncio
+aiohttp
+aiodns
+rsa
